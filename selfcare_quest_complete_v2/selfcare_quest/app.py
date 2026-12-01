@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import streamlit as st
+import requests
 
 from questions import QUESTION_BANK, STAGES
 
@@ -79,7 +80,31 @@ init_state()
 
 def now_iso():
     return datetime.now(timezone.utc).isoformat()
+def send_to_google_sheets(row):
+    try:
+        url = st.secrets["SHEETS_WEBHOOK_URL"]
 
+        data = {
+            "participant_id": row["participant_id"],
+            "datetime": row["recorded_at"],
+            "stage": row["stage_name"],
+            "question_id": row["question_id"],
+            "answer": row["selected_option"],
+            "correct": row["is_correct"],
+        }
+
+        response = requests.post(
+            url,
+            json=data,
+            timeout=20
+        )
+        response.raise_for_status()
+
+        return True
+
+    except Exception as e:
+        print(f"Google Sheetsへの送信エラー: {e}")
+        return False
 
 def current_stage_id():
     return st.session_state.stage_order[st.session_state.stage_index]
@@ -229,6 +254,7 @@ def submit_answer():
     }
     st.session_state.answers.append(row)
     save_answer_record(row)
+    send_to_google_sheets(row)
     st.session_state.last_answered_key = qkey
     st.session_state.last_feedback = {
         "correct": correct,
