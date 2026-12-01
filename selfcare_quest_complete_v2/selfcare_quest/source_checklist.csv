@@ -1,0 +1,23 @@
+﻿問題ID,ステージ,資料名,発行機関,URL,設問との関連,確認状況
+G01,草原,健康・医療情報の見極め方・向き合い方,厚生労働省 eJIM,https://www.ejim.mhlw.go.jp/guidance/health-info.html,情報の出どころ・発信元を確認すること、複数の情報源を比較することを説明。,指導教員確認前
+G02,草原,健康食品（一般の方向け）,消費者庁,https://www.caa.go.jp/policies/policy/consumer_safety/food_safety/food_safety_portal/health_food/,健康食品の安全性・有効性、摂取目安量、注意事項、医薬品との併用について説明。,指導教員確認前
+G03,草原,その情報は「確かな情報」ですか？,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail771/,体験談や個人の意見だけでは効果の根拠にならず、研究による確認が必要と説明。,指導教員確認前
+G04,草原,健康・医療情報の見極め方・向き合い方,厚生労働省 eJIM,https://www.ejim.mhlw.go.jp/guidance/health-info.html,健康情報の数字について、背景や何を意味するかを確認する必要性を説明。,指導教員確認前
+G05,草原,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究デザイン、対象者、対照群など、研究方法を確認する重要性を説明。,指導教員確認前
+G06,草原,Q9 医師から処方されたくすり（医療用医薬品）を使用する場合、どんなことに注意したらよいですか？,医薬品医療機器総合機構（PMDA）,https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html,薬を自己判断で中止・変更せず、気になる症状は医師・薬剤師に相談するよう説明。,指導教員確認前
+F01,深い森,健康食品情報の冷静な受け止め方 Q&A,厚生労働省,https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000113706.pdf,販売事業者が発信する情報には有効性が強調される場合があり、出典や公的・中立的情報を確認する必要性を説明。,指導教員確認前
+F02,深い森,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,観察された改善と原因の関係を区別し、他の要因を考える研究デザインの重要性を説明。,指導教員確認前
+F03,深い森,Chapter 15: Interpreting results and drawing conclusions,Cochrane,https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15,相対リスク減少と絶対リスク減少は異なるため、元のリスクや絶対差を確認する必要性を説明。,指導教員確認前
+F04,深い森,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究対象や脱落・追跡不能など、調査方法の限界を考慮する必要性を説明。設問の対象者の偏りへの適用は教員確認が必要。,指導教員確認前
+F05,深い森,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究の対象者・条件を確認し、研究結果をどの範囲に当てはめられるか慎重に考えるための基礎資料。,指導教員確認前
+F06,深い森,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究の規模や研究報告数、研究デザインによって結論の確かさが異なることを説明。,指導教員確認前
+F07,深い森,Know the Science: Finding Health Information Online,米国国立補完統合衛生センター（NCCIH）,https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources/finding-health-information-online/how-do-you-know-the-information-is-accurate,専門家の意見と研究に基づく情報を区別し、根拠資料を確認するよう説明。,指導教員確認前
+F08,深い森,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,対照群がない前後比較では、自然な変化などと介入の効果を区別しにくいと説明。,指導教員確認前
+F09,深い森,健康・医療情報の見極め方・向き合い方,厚生労働省 eJIM,https://www.ejim.mhlw.go.jp/guidance/health-info.html,一つの情報だけで判断せず、複数の情報源や意見を比べることを推奨。,指導教員確認前
+F10,深い森,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究の方法・対象・範囲に基づき、確認されていない長期効果や一般化を断定しない考え方を説明。,指導教員確認前
+D01,ドラゴンの城,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,動物研究と小規模・対照群なしの人対象研究の限界を踏まえ、効果を確立したと判断しない考え方を説明。,指導教員確認前
+D02,ドラゴンの城,Chapter 15: Interpreting results and drawing conclusions,Cochrane,https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15,相対リスクの半減と絶対リスク差を区別するための根拠。,指導教員確認前
+D03,ドラゴンの城,第25回 医学研究のデザイン,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/column/25/,横断研究では時間的な前後関係が不明確で、関連だけから因果関係を判断できないと説明。,指導教員確認前
+D04,ドラゴンの城,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究対象や追跡不能・脱落などの研究上の限界を考える資料。継続者だけを対象とする偏りの説明は教員確認が必要。,指導教員確認前
+D05,ドラゴンの城,健康食品の「有効性」情報の見極め方～信頼できる確かな情報とは～,医薬基盤・健康・栄養研究所（健康食品の安全性・有効性情報）,https://hfnet.nibn.go.jp/fundamental-knowledg/detail4584/,研究対象と異なる人に結果を一般化する際の限界を考える資料。,指導教員確認前
+D06,ドラゴンの城,企業の資金提供と研究の結果,Cochrane（コクラン）,https://www.cochrane.org/ja/evidence/MR000033_industry-sponsorship-and-research-outcome,企業スポンサー研究ではスポンサー製品に有利な結果・結論が多い傾向を報告。ただし資金提供だけで個別研究を誤りと決めず、方法・利益相反・他資料を確認する。,指導教員確認前
